@@ -26,12 +26,12 @@ Total: **4,011** lines of code across **35** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.6 / 10**
+Overall score: **5.5 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (3/10) — 2 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 3
 - **Code-Review** (0/10) — Found 0/10 approved changesets -- score normalized to 0
+- **Maintained** (2/10) — 1 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 1 | 7 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 1 | 7 | 0 | 0 | 1 |
-| last180d | 2026-07-02 | 0 | 2 | 8 | 0 | 0 | 2 |
-| 360d | 2026-01-03 | 2 | 17 | 8 | 0 | 0 | 22 |
-| last720d | 2025-01-08 | 8 | 55 | 8 | 13 | 2 | 144 |
+| 30d | 2026-11-30 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 1 | 7 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 1 | 7 | 0 | 0 | 1 |
+| last180d | 2026-07-03 | 0 | 1 | 8 | 0 | 0 | 2 |
+| 360d | 2026-01-04 | 2 | 17 | 8 | 0 | 0 | 22 |
+| last720d | 2025-01-09 | 8 | 55 | 8 | 13 | 2 | 144 |
 
 ## Release assets
 
@@ -79,6 +79,16 @@ Lowest-scoring checks:
 | [cariddi_1.4.6_windows_386.zip](https://github.com/edoardottt/cariddi/releases/download/v1.4.6/cariddi_1.4.6_windows_386.zip) | 4.3 MiB | `native/win/x64` |
 | [cariddi_1.4.6_windows_amd64.zip](https://github.com/edoardottt/cariddi/releases/download/v1.4.6/cariddi_1.4.6_windows_amd64.zip) | 4.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/cariddi). **7** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.4.6` | ✅ latest |
+| Nix unstable | `1.4.6` | ✅ latest |
+| Alpine edge | `1.4.5` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for cariddi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cariddi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +98,4 @@ Install metadata for cariddi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:16:13Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:30:53Z._
