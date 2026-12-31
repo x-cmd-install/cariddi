@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 1 | 7 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 1 | 7 | 0 | 0 | 1 |
-| last180d | 2026-07-03 | 0 | 1 | 8 | 0 | 0 | 2 |
-| 360d | 2026-01-04 | 2 | 17 | 8 | 0 | 0 | 22 |
-| last720d | 2025-01-09 | 8 | 55 | 8 | 13 | 2 | 144 |
+| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 1 | 7 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 1 | 7 | 0 | 0 | 1 |
+| last180d | 2026-07-04 | 0 | 1 | 8 | 0 | 0 | 2 |
+| 360d | 2026-01-05 | 2 | 17 | 8 | 0 | 0 | 22 |
+| last720d | 2025-01-10 | 8 | 53 | 8 | 13 | 2 | 144 |
 
 ## Release assets
 
@@ -79,16 +79,6 @@ Lowest-scoring checks:
 | [cariddi_1.4.6_windows_386.zip](https://github.com/edoardottt/cariddi/releases/download/v1.4.6/cariddi_1.4.6_windows_386.zip) | 4.3 MiB | `native/win/x64` |
 | [cariddi_1.4.6_windows_amd64.zip](https://github.com/edoardottt/cariddi/releases/download/v1.4.6/cariddi_1.4.6_windows_amd64.zip) | 4.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/cariddi). **7** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.4.6` | ✅ latest |
-| Nix unstable | `1.4.6` | ✅ latest |
-| Alpine edge | `1.4.5` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for cariddi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cariddi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +88,4 @@ Install metadata for cariddi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:30:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:24:21Z._
